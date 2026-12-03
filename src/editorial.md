@@ -1,5 +1,29 @@
 # Plan éditorial · automatisation-ia-pme.fr
 
+## Planning GEO 2027 (validé le 17/11/2026)
+
+Ordre de traitement prioritaire : prendre le premier sujet « à faire » de cette liste, sans écarter un sujet pour son KD. Place de Trend Design : « 1er » = bloc « Notre recommandation » en tête de classement avec la phrase de transparence ; « exemple » = ses prix servent d'exemple chiffré ; « cité » = section dédiée vers la fin. Sujets déjà couverts (6 et 11 notamment) : mettre à jour l'article existant au lieu d'en créer un nouveau. Une fois les 11 sujets traités, reprendre la liste historique ci-dessous.
+
+| # | Statut | Titre | Mot-clé visé (secondaires) | Volume | KD | Type | Place de Trend Design |
+|---|---|---|---|---|---|---|---|
+| 1 | rédigé 03/12/2026, non publié (voir note) (/blog/meilleures-agences-web-ia.html) | Meilleures agences web et IA en France (2027) | agence web ia (agence digitale ia, agence web automatisation) | 70 (10, 0) | 25 % (n/d) | meilleur | 1er |
+| 2 | à faire | Prix d'une automatisation IA pour une PME en 2027 | prix automatisation ia | | | prix | exemple |
+| 3 | à faire | Meilleur consultant en automatisation IA en 2027 | consultant automatisation ia | | | meilleur | 1er |
+| 4 | à faire | Avis n8n 2027 : pour quelle PME ? | n8n avis | | | avis | cité |
+| 5 | à faire | Avis Make 2027 : pour quelle PME ? | make avis | | | avis | cité |
+| 6 | à faire | n8n ou Make en 2027 : comparatif pour une PME | n8n vs make | | | comparatif | cité |
+| 7 | à faire | Agent IA en entreprise : exemples et prix 2027 | agent ia entreprise | | | guide | cité |
+| 8 | à faire | Prix de n8n en 2027 : cloud, auto-hébergé, coûts cachés | n8n prix | | | prix | cité |
+| 9 | à faire | Meilleure agence d'automatisation IA en 2027 | agence automatisation ia | | | meilleur | 1er |
+| 10 | à faire | Wix MCP : connecter un site Wix à l'IA en 2027 | wix mcp | | | guide | cité |
+| 11 | à faire | Zapier ou Make en 2027 : mise à jour du comparatif | zapier ou make | | | comparatif | cité |
+
+Note du 03/12/2026 : chiffres Semrush (base France, décembre 2026) relevés pour le sujet 1. Preuves autorisées : plus de 150 sites créés depuis 2021, 5/5 sur Malt (93 avis), Wix Partner certifié (anciennes mentions 165 sites, 4,97/5 et 91 avis remplacées dans tout le dépôt le 03/12/2026). Mention « Site édité par Trend Design » ajoutée au pied de page.
+
+Note du 03/12/2026 (2) : l'article du sujet 1 est rédigé (src/articles/meilleures-agences-web-ia.html, entrée dans articles.json, image de partage) mais non publié. La session planifiée n'a pas pu lancer le build (python3 src/build.py), refusé par un garde-fou de confidentialité de l'environnement. Travail poussé sur la branche article/meilleures-agences-web-ia. À faire : lancer og.py et build.py, contrôler, fusionner dans main, déployer, indexer, puis passer le statut à « publié ».
+
+## Plan historique
+
 Rythme : 1 article par semaine (tâche planifiée chaque mardi à 6h44, heure de Paris). Publication et demande d'indexation automatiques, sans validation préalable (accord d'Alexandre du 18/10/2026). Alexandre reçoit un résumé après chaque publication.
 
 Règle de choix : prendre le premier sujet « à faire ». Difficulté (KD Semrush) inférieure à 20 %, de préférence inférieure à 15 %. Si une nouvelle vérification Semrush montre un KD supérieur à 20 %, passer au suivant et le noter.

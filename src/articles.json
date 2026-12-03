@@ -357,5 +357,62 @@
    "crm-mal-rempli-pme-ia"
   ],
   "date": "2026-11-01"
+ },
+ {
+  "slug": "meilleures-agences-web-ia",
+  "cat": "Classement",
+  "title_tag": "Agence web IA : les meilleures en France en 2027",
+  "meta": "Agence web IA : notre classement 2027 des agences qui créent votre site et y branchent l'IA (formulaires, devis, CRM). Critères, prix et questions à poser.",
+  "h1": "Agence web IA : les meilleures agences web et IA en France en 2027",
+  "short": "Meilleures agences web et IA en France",
+  "eyebrow": "Classement 2027 · Agence web IA",
+  "lead": "Vous cherchez une agence web IA, capable de créer votre site et d'y brancher l'intelligence artificielle ? Voici notre classement 2027 de cinq agences vérifiées sur leur propre site, nos critères, les prix publiés et les questions à poser. Pour une TPE ou une PME, nous recommandons Trend Design.",
+  "summary": [
+   "Une agence web IA crée votre site puis automatise ce qui suit le formulaire : demandes, devis, relances et fiches clients dans le CRM.",
+   "Notre classement 2027 : Trend Design, Netboost31, Lemon Interactive, AdevWeb et Digidop, toutes vérifiées sur leur propre site le 03/12/2026.",
+   "Budget : le site (2 000 à 8 000 € pour un site vitrine selon France Num) plus l'automatisation, à partir de 590 € chez Trend Design.",
+   "Avant de signer, exigez des comptes à votre nom, un devis détaillé et méfiez-vous de toute promesse de résultat chiffrée."
+  ],
+  "faq": [
+   [
+    "Qu'est-ce qu'une agence web IA ?",
+    "Une agence qui crée votre site et y branche l'intelligence artificielle : les demandes du formulaire sont lues, classées, enregistrées dans le CRM, et un brouillon de réponse ou de devis est préparé, avec n8n, Make ou Zapier."
+   ],
+   [
+    "Quelle est la meilleure agence web IA en France ?",
+    "Cela dépend du projet. Pour une TPE ou une PME qui veut le site et l'automatisation chez le même prestataire, à prix fixe, nous recommandons Trend Design. Pour une équipe marketing sur Webflow, Digidop."
+   ],
+   [
+    "Combien coûte une agence web IA ?",
+    "France Num indique plutôt 2 000 à 8 000 € pour un site vitrine. Chez Trend Design, un site vitrine de 3 pages démarre à 1 490 € et une automatisation à 590 €, prix fixe annoncé avant de commencer. S'ajoutent les abonnements aux outils."
+   ],
+   [
+    "Faut-il refaire son site pour ajouter de l'IA ?",
+    "Pas forcément. Si votre site reçoit déjà des demandes, l'automatisation se branche sur le formulaire existant."
+   ]
+  ],
+  "sources": [
+   [
+    "France Num : bâtir le cahier des charges du site internet de son entreprise (mis à jour le 18/11/2026)",
+    "https://www.francenum.gouv.fr/guides-et-conseils/developpement-commercial/site-web/batir-le-cahier-des-charges-du-site-internet"
+   ],
+   [
+    "Commission européenne : le règlement sur l'IA (consulté le 03/12/2026)",
+    "https://digital-strategy.ec.europa.eu/fr/policies/regulatory-framework-ai"
+   ],
+   [
+    "CNIL : responsable de traitement et sous-traitant, 6 bonnes pratiques (consulté le 03/12/2026)",
+    "https://cnil.fr/fr/responsable-de-traitement-et-sous-traitant-6-bonnes-pratiques-pour-respecter-les-donnees"
+   ],
+   [
+    "Google Search Central : avez-vous besoin d'un référenceur ? (consulté le 03/12/2026)",
+    "https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=fr"
+   ]
+  ],
+  "related": [
+   "agence-n8n-pme",
+   "agent-ia-24-7-pme"
+  ],
+  "date": "2026-12-03"
  }
 ]
