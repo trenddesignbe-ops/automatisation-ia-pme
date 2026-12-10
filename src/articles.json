@@ -234,7 +234,8 @@
    "crm-mal-rempli-pme-ia"
   ],
   "date": "2026-10-20",
-  "lead_html": "Combien coûte une automatisation n8n, et faut-il passer par une agence ou par un freelance ? Voici ce qui compose le prix, les questions à poser avant de signer, et les cas où un freelance spécialisé suffit largement. Vous cherchez directement un prestataire ? Voyez ma page <a href=\"../agence-automatisation-n8n.html\">agence n8n</a>."
+  "lead_html": "Combien coûte une automatisation n8n, et faut-il passer par une agence ou par un freelance ? Voici ce qui compose le prix, les questions à poser avant de signer, et les cas où un freelance spécialisé suffit largement. Vous cherchez directement un prestataire ? Voyez ma page <a href=\"../agence-automatisation-n8n.html\">agence n8n</a>.",
+  "updated": "2026-12-10"
  },
  {
   "slug": "n8n-gratuit-pme",
@@ -357,5 +358,70 @@
    "crm-mal-rempli-pme-ia"
   ],
   "date": "2026-11-01"
+ },
+ {
+  "slug": "meilleures-agences-web-ia",
+  "cat": "Classement",
+  "title_tag": "Agence web IA : les 6 meilleures en France (2027)",
+  "meta": "Agence web IA : notre classement 2027 de 6 agences qui créent votre site et le relient à l'IA (n8n, Make, CRM). Critères, prix publiés, questions à poser.",
+  "h1": "Agence web IA : les meilleures agences web et IA en France en 2027",
+  "short": "Meilleures agences web et IA en 2027",
+  "eyebrow": "Classement · Agence web IA",
+  "lead": "Vous cherchez une agence web IA, capable de créer votre site et de brancher derrière lui l'intelligence artificielle et l'automatisation ? Voici six prestataires vérifiés sur leur propre site, classés selon des critères affichés, avec leurs prix publiés et les questions à poser avant de signer.",
+  "summary": [
+   "Une agence web IA crée le site et le relie à vos outils : formulaires vers le CRM, devis préparés, relances, réponses aux clients.",
+   "Notre classement 2027 : Trend Design, GoldWizard, EP Digital, AdevWeb, Noqode et Digidop, vérifiés sur leur site le 10/12/2026.",
+   "Les prix publiés vont d'une landing page dès 490 € à des projets d'automatisation de plusieurs milliers d'euros HT.",
+   "Exigez des comptes à votre nom, un contrat de sous-traitance et une validation humaine au démarrage."
+  ],
+  "faq": [
+   [
+    "Qu'est-ce qu'une agence web IA ?",
+    "C'est un prestataire qui crée votre site internet et y ajoute l'intelligence artificielle et l'automatisation : les demandes du formulaire arrivent dans votre CRM, l'IA prépare une réponse ou un devis, les relances partent seules. Les outils les plus courants sont n8n, Make et Zapier."
+   ],
+   [
+    "Quelle est la meilleure agence web IA en France ?",
+    "Il n'y en a pas une seule pour tous les projets. Pour une TPE ou une PME qui veut un site et ses premières automatisations à prix fixe, nous recommandons Trend Design. Pour relier un ERP ou plusieurs équipes, une agence technique comme AdevWeb ou Noqode est plus adaptée."
+   ],
+   [
+    "Combien coûte une agence web IA ?",
+    "Il faut compter le site, payé une fois, puis la mise en place des automatisations et les abonnements d'outils. Chez Trend Design, une landing page démarre à 1 190 €, un site vitrine de 3 pages à 1 490 € et une automatisation à 590 €, avec un prix fixe annoncé avant de commencer."
+   ],
+   [
+    "Faut-il le même prestataire pour le site et l'automatisation ?",
+    "Ce n'est pas obligatoire, mais c'est plus simple pour une petite structure : le formulaire est pensé dès le départ pour alimenter vos outils, et vous n'avez qu'un interlocuteur en cas de problème."
+   ]
+  ],
+  "sources": [
+   [
+    "France Num : bâtir le cahier des charges du site internet de son entreprise (consulté le 10/12/2026)",
+    "https://www.francenum.gouv.fr/guides-et-conseils/developpement-commercial/site-web/batir-le-cahier-des-charges-du-site-internet"
+   ],
+   [
+    "CNIL : responsable de traitement et sous-traitant, 6 bonnes pratiques (consulté le 10/12/2026)",
+    "https://cnil.fr/fr/responsable-de-traitement-et-sous-traitant-6-bonnes-pratiques-pour-respecter-les-donnees"
+   ],
+   [
+    "Google Search Central : avez-vous besoin d'un référenceur ? (consulté le 10/12/2026)",
+    "https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=fr"
+   ],
+   [
+    "GoldWizard : création de site, automatisation et IA, prix affichés (consulté le 10/12/2026)",
+    "https://goldwizard.fr/"
+   ],
+   [
+    "AdevWeb : automatisation IA et agents, fourchettes de budget (consulté le 10/12/2026)",
+    "https://www.adevweb.com/services/automatisation-ia-entreprise"
+   ],
+   [
+    "Noqode : agence automatisation n8n et Make, du site au CRM (consulté le 10/12/2026)",
+    "https://www.noqode.fr/agence-automatisation"
+   ]
+  ],
+  "related": [
+   "agence-n8n-pme",
+   "zapier-make-n8n-choisir"
+  ],
+  "date": "2026-12-10"
  }
 ]

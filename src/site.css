@@ -144,6 +144,7 @@ img { max-width: 100%; height: auto; }
 .wordmark { display: block; width: 100%; height: auto; margin-top: 64px; padding: 0 40px; }
 .wordmark text { fill: var(--blue); font-family: var(--sans); font-weight: 600; letter-spacing: -.06em; }
 .foot__bar { padding: 24px 40px 32px; display: flex; justify-content: space-between; gap: 16px; font-size: 16px; line-height: 1.3; color: var(--taupe); }
+.foot__bar a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .wa { position: fixed; z-index: 20; right: calc(20px + env(safe-area-inset-right, 0px)); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); width: 56px; height: 56px; border-radius: 50%; background: #25d366; color: #fff; display: grid; place-items: center; box-shadow: 0 6px 20px rgba(37,211,102,.35); transition: transform .2s ease; }
 .wa svg { width: 28px; height: 28px; fill: currentColor; }
 .wa:hover { transform: translateY(-3px); }
