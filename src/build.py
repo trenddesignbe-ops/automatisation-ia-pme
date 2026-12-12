@@ -151,7 +151,7 @@ def footer(p, band=True, band_title='Et si vos demandes se traitaient toutes seu
       <div><p class="foot__h">Offre</p><ul><li><a href="{h}#solutions">Solutions</a></li><li><a href="{p}tarifs.html">Tarifs</a></li><li><a href="{p}formation-automatisation-ia.html">Formation IA</a></li><li><a href="{p}a-propos.html">À propos</a></li><li><a href="{p}blog.html">Blog</a></li><li><a href="{h}#contact">Contact</a></li></ul></div>
       <div><p class="foot__h">Solutions</p><ul><li><a href="{p}agent-ia-service-client.html">Agent IA service client</a></li><li><a href="{p}devis-automatise.html">Devis automatisé</a></li><li><a href="{p}automatisation-crm.html">Automatisation CRM</a></li><li><a href="{p}prospection-automatisee.html">Prospection automatisée</a></li><li><a href="{p}automatisation-facturation-relances.html">Factures et relances</a></li><li><a href="{p}creation-contenu-ia.html">Création de contenu IA</a></li><li><a href="{p}automatisation-recrutement.html">Recrutement</a></li></ul></div>
       <div><p class="foot__h">Outils</p><ul><li><a href="{p}agence-automatisation-n8n.html">Agence n8n</a></li><li><a href="{p}integrateur-make.html">Agence Make</a></li><li><a href="{p}integrateur-zapier.html">Intégrateur Zapier</a></li><li><a href="{p}agent-ia-claude.html">Agent IA Claude</a></li><li><a href="{p}creation-site-ia-claude-code-codex.html">Agence Claude Code</a></li><li><a href="{p}integrations.html">Toutes les intégrations</a></li></ul></div>
-      <div><p class="foot__h">Trend Design</p><ul><li><a href="https://www.trend-design.fr/">Création de sites internet</a></li><li><a href="https://www.trend-design.fr/">Référencement SEO</a></li></ul><p class="foot__h">Réseaux</p><ul><li><a href="{MALT}" rel="noopener">Malt</a></li><li><a href="{LINKEDIN}" rel="noopener">LinkedIn</a></li></ul></div>
+      <div><p class="foot__h">Trend Design</p><ul><li><a href="https://www.trend-design.fr/">Création de sites internet</a></li><li><a href="https://www.trend-design.fr/webdesign/creation-site-internet-ia">Site internet créé avec l'IA</a></li><li><a href="https://www.trend-design.fr/webdesign/agence-chatbot-ia">Chatbot IA pour site</a></li><li><a href="https://www.trend-design.fr/webdesign/audit-seo">Audit SEO</a></li></ul><p class="foot__h">Réseaux</p><ul><li><a href="{MALT}" rel="noopener">Malt</a></li><li><a href="{LINKEDIN}" rel="noopener">LinkedIn</a></li></ul></div>
       <div><p class="foot__h">Légal</p><ul><li><a href="{p}mentions-legales.html">Mentions légales</a></li><li><a href="{p}mentions-legales.html#confidentialite">Confidentialité</a></li><li><a href="{p}mentions-legales.html#cookies">Cookies</a></li><li><a href="#" data-cc-open>Gérer les cookies</a></li></ul></div>
     </nav>
   </div>
@@ -747,7 +747,7 @@ def build_index():
     fnav = re.search(r'<nav class="foot__cols".*?</nav>', footer(''), flags=re.S).group(0)
     s, n3 = re.subn(r'<nav class="foot__cols".*?</nav>', lambda m: fnav, s, count=1, flags=re.S)
     assert n3 == 1
-    s = s.replace('<title>Automatisation IA PME : agent IA 24/7, n8n, Make, Zapier</title>', '<title>Automatisation IA pour TPE et PME : n8n, Make et Zapier</title>')
+    s = s.replace('<title>Automatisation IA PME : agent IA 24/7, n8n, Make, Zapier</title>', '<title>Automatisation IA PME : agence IA pour TPE et PME</title>')
     # regenerate the 3 latest articles block
     i = s.find('<div class="posts reveal"')
     j = s.find('</article></div>', i) + len('</article></div>')
