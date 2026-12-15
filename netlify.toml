@@ -195,6 +195,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/taches-repetitives-pme.html"
+  to = "/blog/taches-repetitives-pme"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/zapier-make-n8n-choisir.html"
   to = "/blog/zapier-make-n8n-choisir"
   status = 301

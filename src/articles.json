@@ -52,7 +52,8 @@
   ],
   "related": [
    "zapier-make-n8n-choisir",
-   "crm-mal-rempli-pme-ia"
+   "crm-mal-rempli-pme-ia",
+   "taches-repetitives-pme"
   ],
   "date": "2026-10-18"
  },
@@ -354,8 +355,70 @@
   ],
   "related": [
    "zapier-make-n8n-choisir",
-   "crm-mal-rempli-pme-ia"
+   "crm-mal-rempli-pme-ia",
+   "taches-repetitives-pme"
   ],
   "date": "2026-11-01"
+ },
+ {
+  "slug": "taches-repetitives-pme",
+  "date": "2026-12-15",
+  "cat": "Guide",
+  "eyebrow": "Guide · Tâches répétitives",
+  "title_tag": "Tâches répétitives en PME : les 10 à automatiser (2027)",
+  "meta": "Tâches répétitives en PME : les 10 à automatiser en premier (demandes, devis, relances, CRM, factures), comment les repérer et par où commencer en 2027.",
+  "h1": "Tâches répétitives en PME : les 10 à automatiser en premier en 2027",
+  "short": "Tâches répétitives en PME : les 10 à automatiser",
+  "lead": "Copier-coller, ressaisies, relances oubliées : chaque PME a ses tâches répétitives. Voici comment les repérer en une semaine, les 10 à automatiser en premier, ce qu'il vaut mieux garder humain, et par où commencer sans tout changer.",
+  "summary": [
+   "Une tâche mérite d'être automatisée si elle revient souvent, suit une règle claire, passe d'un outil à l'autre et coûte cher quand on l'oublie.",
+   "Les 10 premières : accusés de réception, demandes d'avis, rappels de rendez-vous, saisie CRM, relances de devis et de factures, tri des e-mails, reporting, devis et factures fournisseurs.",
+   "Les réclamations, les décisions sur les personnes et les processus flous restent humains.",
+   "Commencez par une seule tâche, mesurez pendant un mois, puis passez à la suivante."
+  ],
+  "faq": [
+   [
+    "Quelles tâches répétitives automatiser en premier dans une PME ?",
+    "Celles qui reviennent chaque semaine et font perdre des clients quand elles sont oubliées : la réponse aux demandes, la relance des devis, la relance des factures, la saisie des contacts dans le CRM et la demande d'avis Google après une prestation."
+   ],
+   [
+    "Comment savoir si une tâche peut être automatisée ?",
+    "Elle doit revenir souvent, suivre une règle que vous savez écrire en une phrase et passer d'un outil à l'autre. Si chacun la fait à sa façon, fixez d'abord la règle avant de l'automatiser."
+   ],
+   [
+    "Faut-il savoir coder pour automatiser des tâches répétitives ?",
+    "Non. Des outils comme n8n, Make ou Zapier relient vos logiciels sans code. Les scénarios simples se montent seul, les plus complets demandent un peu de méthode ou un accompagnement."
+   ],
+   [
+    "Combien coûte l'automatisation d'une tâche en PME ?",
+    "Il faut compter l'abonnement aux outils, l'usage du modèle d'IA et la construction du scénario. Chez moi, la mise en place démarre à 590 €, avec un prix fixe annoncé avant de commencer."
+   ],
+   [
+    "Qu'est-ce qu'il ne faut pas automatiser ?",
+    "Les réclamations, les litiges et les décisions sur les personnes doivent rester humains. L'automatisation peut les repérer et vous alerter, mais la réponse et la décision vous reviennent."
+   ]
+  ],
+  "sources": [
+   [
+    "France Num : l'automatisation, une solution indispensable pour gagner du temps",
+    "https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/numerisation-des-processus/lautomatisation-une-solution"
+   ],
+   [
+    "Tarifs n8n",
+    "https://n8n.io/pricing/"
+   ],
+   [
+    "Tarifs Make",
+    "https://www.make.com/en/pricing"
+   ],
+   [
+    "Tarifs Zapier",
+    "https://zapier.com/pricing"
+   ]
+  ],
+  "related": [
+   "crm-mal-rempli-pme-ia",
+   "zapier-make-n8n-choisir"
+  ]
  }
 ]

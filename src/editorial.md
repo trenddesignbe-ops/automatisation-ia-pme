@@ -12,6 +12,8 @@ Note du 22/10/2026 (2) : 14 pages outils créées (n8n, Make, Zapier, Claude, Ch
 
 Note du 22/10/2026 : sujets « automatisation reporting excel » et « automatisation crm » ajoutés en tête à partir des captures Semrush d'Alexandre.
 
+Note du 15/12/2026 : depuis le 12/12/2026, l'ordre des sujets suit l'onglet « 📅 Planning contenus » du Sheet « Ma visibilité ». Sujet 12 publié, aucun autre article parti cette semaine. Top 5 Google (15/12) : skuria.fr, francenum.gouv.fr, deel.com, gpomag.fr, wedevops.fr.
+
 Note du 01/11/2026 : revérification Semrush impossible (unités API Semrush épuisées), chiffres du plan conservés pour le sujet 11.
 
 Note du 27/10/2026 : revérification Semrush impossible (unités API Semrush épuisées), chiffres du plan conservés pour le sujet 10.
@@ -31,7 +33,7 @@ Note du 20/10/2026 : revérification Semrush impossible (unités API Semrush ép
 | 9 | fait 22/10/2026 (page dédiée /automatisation-facturation-relances.html, ne pas écrire d'article sur ce mot-clé) | automatisation des relances clients (relances factures 70, relances de paiements automatisés 70, comment automatiser demande avis 70) | 50 | n/d | Relances clients et factures : les automatiser sans froisser (inclut artisans et avis Google) |
 | 10 | publié 27/10/2026 (/blog/n8n-gratuit-pme.html) | n8n gratuit | 480 | 13 % | n8n gratuit : ce qui est vraiment gratuit, et ce que ça coûte vraiment à une PME |
 | 11 | publié 01/11/2026 (/blog/plateforme-automatisation-marketing-pme.html) | meilleure plateforme d'automatisation marketing pour pme | 3 600 | 14 % | Quelle plateforme d'automatisation marketing pour une PME ? Comparatif honnête |
-| 12 | à faire | pme france automatisation problèmes répétitifs | 210 | 7 % | Tâches répétitives en PME : les 10 à automatiser en premier |
+| 12 | publié 15/12/2026 (/blog/taches-repetitives-pme) | pme france automatisation problèmes répétitifs | 210 | 7 % | Tâches répétitives en PME : les 10 à automatiser en premier |
 | 13 | à faire | standard téléphonique automatisé ia (appel automatisé ia) | 260 (+260) | 15 % (19 %) | Standard téléphonique automatisé par IA : ce qu'il peut faire pour une TPE |
 | 14 | à faire | n8n c'est quoi (n8n c est quoi) | 590 (+210) | 19 % | n8n, c'est quoi ? L'explication simple pour les dirigeants |
 | 15 | fait 22/10/2026 (page dédiée /agent-ia-claude.html, ne pas écrire d'article sur ce mot-clé) | agent ia claude | 260 | 15 % | Créer un agent IA avec Claude : exemples concrets pour une PME |
